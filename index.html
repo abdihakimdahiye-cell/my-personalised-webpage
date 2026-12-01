@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personalised Webpage</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connect JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to My Personalised Webpage</h1>
+
+        <p>Enter your details below.</p>
+
+        <!-- User Input Form -->
+        <form id="userForm">
+
+            <label for="name">Your Name:</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <label for="age">Your Age:</label>
+            <input type="number" id="age"
+                   placeholder="Enter your age"
+                   min="1" max="120" required>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <!-- Personalised Greeting -->
+        <h2 id="greeting"></h2>
+
+        <!-- Age in Months -->
+        <p id="months"></p>
+
+        <!-- Adult Content Message -->
+        <p id="ageMessage"></p>
+
+        <!-- Motivational Quotes -->
+        <h2>Motivational Quotes</h2>
+        <ul id="quoteList"></ul>
+
+        <button id="clearButton" type="button">
+            Clear Details
+        </button>
+
+    </div>
+
+</body>
+</html>
